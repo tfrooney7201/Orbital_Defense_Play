@@ -1,0 +1,19 @@
+{
+ "attractMode":{
+  "enabled":true,"speedMultiplier":0.5,"asteroidCount":8,"asteroidRespawnMin":1,"asteroidRespawnMax":3,
+  "satelliteCount":3,"satelliteInvulnerable":true,"alienCount":2,"alienFire":false,"shieldRepairs":false,
+  "menuDuration":20,"highScoreDuration":10,"destructionDuration":5,"soundEnabled":false
+ },
+ "width":1200,"height":900,"hz":120,"earth":68,"day":120,
+ "rings":[100,130,160],"periods":[30,-24,40],"panels":24,"thickness":8,"repair":2,
+ "orbits":[205,245,285],"orbitPeriod":12,"launch":2,"eastFirst":true,
+ "verticalAscent":0.30,"insertionAngles":[30,45,60],
+ "exhaustTrail":true,"trailLifetime":0.60,"boosterSeparation":true,"boosterLifetime":0.75,
+ "inventory":3,"capacity":5,"slots":5,"shotSpeed":650,"shotRadius":3,"cursorSpeed":400,"cursorSize":16,
+ "rockSizes":[10,16,23],"rockSpeed":85,"spin":[15,60],"rocks":[5,2,40],"safeZone":330,
+ "ships":[0,1,30],"shipSpeed":[90,5,180],"shipSize":[44,22],"alienSpeed":[135,5,260],
+ "alienRadius":5,"targetRadius":60,"interval":[3,-0.1,1.25],"lanes":[70,130],"spawnDelay":3,
+ "points":{"rocks":10,"ships":100,"intercepts":50},"bonus":[3,2,1],"firstExtra":5000,"extraStep":10000,
+ "breakTime":8,"repairTime":3,"countdown":3,"particles":20,"volume":0.45,
+ "colors":["#00ffff","#386bff","#ff28ed"],"rock":"#ffb000","enemy":"#ff304f","bolt":"#ff6600","shot":"#76ff03","aim":"#ffff00"
+}
